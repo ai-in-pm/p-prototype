@@ -1,8 +1,8 @@
 packaging
-werkzeug==2.3.8
+werkzeug==3.1.6
 pandas >=2.0.0, <2.1.0
 flask-restx >= 1.0.1, < 2.0.0
-flask == 2.2.5
+flask == 3.1.3
 python-multipart >= 0.0.5
 pyparsing == 2.3.1
 cryptography>=35.0
@@ -23,7 +23,7 @@ pydantic-settings >= 2.1.0
 mindsdb-evaluator >= 0.0.7, < 0.1.0
 checksumdir >= 1.2.0
 duckdb == 0.9.1
-requests == 2.32.3
+requests == 2.33.0
 pydateinfer==0.3.0
 dataprep_ml==24.5.1.2
 dill == 0.3.6
@@ -33,8 +33,8 @@ botocore
 boto3
 python-dateutil
 gunicorn
-scikit-learn==1.3.2
-protobuf==3.20.3
+scikit-learn==1.5.0
+protobuf==5.29.6
 hierarchicalforecast~=0.4.0
 google-auth-oauthlib
 msal
